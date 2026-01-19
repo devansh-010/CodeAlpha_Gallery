@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="nature">Nature</button>
+        <button class="filter-btn" data-filter="city">City</button>
+        <button class="filter-btn" data-filter="tech">Tech</button>
+    </div>
+
+    <div class="gallery-container">
+        <div class="gallery-item" data-category="nature">
+            <img src="https://picsum.photos/id/1015/600/400" alt="Mountain River">
+            <div class="overlay">
+                <h3>Mountain River</h3>
+                <p>Nature Category</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="https://images.stockcake.com/public/d/9/1/d9168dc8-0764-470e-807d-c1552b4849c6_large/illuminated-city-bridge-stockcake.jpg" alt="City Bridge">
+            <div class="overlay">
+                <h3>City Bridge</h3>
+                <p>City Category</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="tech">
+            <img src="https://picsum.photos/id/0/600/400" alt="Laptop Work">
+            <div class="overlay">
+                <h3>Laptop Work</h3>
+                <p>Tech Category</p>
+            </div>
+        </div>
+         <div class="gallery-item" data-category="nature">
+            <img src="https://picsum.photos/id/1016/600/400" alt="Canyon">
+            <div class="overlay">
+                <h3>Canyon</h3>
+                <p>Nature Category</p>
+            </div>
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="https://picsum.photos/id/1076/600/400" alt="Urban Building">
+            <div class="overlay">
+                <h3>Urban Building</h3>
+                <p>City Category</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <img class="lightbox-image" src="" alt="Lightbox Preview">
+        <div class="caption-container">
+            <p id="caption"></p>
+        </div>
+        <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+        <a class="next" onclick="changeSlide(1)">&#10095;</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
